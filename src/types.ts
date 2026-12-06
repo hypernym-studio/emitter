@@ -64,4 +64,4 @@ export interface Emitter<Events extends EventsMap> {
   ): void
 }
 
-export * from '@'
+export * from './index.ts'

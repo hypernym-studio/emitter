@@ -5,7 +5,7 @@ import type {
   EventOptions,
   EventDetails,
   Emitter,
-} from './types'
+} from './types.ts'
 
 /**
  * Creates an event emitter.
