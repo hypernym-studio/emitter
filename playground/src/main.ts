@@ -1,5 +1,5 @@
-import { createEmitter } from '@'
-import type { Emitter } from '@/types'
+import { createEmitter } from '../../src/index.ts'
+import type { Emitter } from '../../src/types.ts'
 
 type Events = {
   'event-1': { x: number; y: number }
