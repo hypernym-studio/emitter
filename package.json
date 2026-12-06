@@ -1,7 +1,7 @@
 {
   "name": "@hypernym/emitter",
   "version": "3.1.0",
-  "author": "Hypernym Studio",
+  "author": "Ivo Dolenc",
   "description": "A super simple and lightweight event emitter.",
   "license": "MIT",
   "repository": {
@@ -44,15 +44,28 @@
     "show-size": "pnpm --silent show-size:min && pnpm --silent show-size:gzip",
     "prepublishOnly": "pnpm run build"
   },
+  "peerDependencies": {
+    "@types/node": ">=24.0.0",
+    "typescript": ">=6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/node": {
+      "optional": true
+    },
+    "typescript": {
+      "optional": true
+    }
+  },
   "devDependencies": {
-    "@hypernym/bundler": "^0.32.2",
-    "@hypernym/changelog": "^0.3.0",
-    "@hypernym/oxlint-config": "^0.1.0",
-    "@hypernym/tsconfig": "^2.7.1",
-    "@types/node": "^25.6.0",
-    "oxfmt": "^0.45.0",
-    "oxlint": "^1.60.0",
-    "typescript": "^5.9.3",
-    "vite": "^8.0.8"
+    "@hypernym/bundler": "^0.40.0",
+    "@hypernym/changelog": "^0.10.1",
+    "@hypernym/oxfmt-config": "^0.10.0",
+    "@hypernym/oxlint-config": "^0.10.0",
+    "@hypernym/tsconfig": "^3.1.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   }
 }
