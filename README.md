@@ -17,7 +17,7 @@
 <pre align="center">pnpm add @hypernym/emitter</pre>
 
 <p align="center">
-  <sub>Size: <code>~0.61 KB</code> min, <code>~0.33 KB</code> gzip</sub>
+  <sub>Size: <code>~0.63 KB</code> min, <code>~0.36 KB</code> gzip</sub>
 </p>
 
 <br>
@@ -27,9 +27,10 @@
 - Ultra Lightweight & Powerful
 - Framework Independent
 - Written in TypeScript
+- Built-in Type Declarations
 - Native SSR Support
 - No External Dependencies
-- API Friendly
+- API-Friendly
 
 ## CDN
 
@@ -280,6 +281,8 @@ emitter.events.size
 
 ## License
 
-Developed in 🇭🇷 Croatia, © Hypernym Studio.
+Developed in 🇭🇷 Croatia.
 
-Released under the [MIT](LICENSE.txt) license.
+Copyright © Ivo Dolenc.
+
+Licensed under the [MIT](LICENSE.txt) License.
