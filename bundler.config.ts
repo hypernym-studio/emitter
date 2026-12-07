@@ -24,6 +24,7 @@ const config: BundlerConfig = defineConfig({
       minify: true,
     },
   ],
+  comments: false,
 })
 
 export { config as default }
