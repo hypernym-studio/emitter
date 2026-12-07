@@ -1,6 +1,6 @@
 {
   "name": "@hypernym/emitter",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "author": "Ivo Dolenc",
   "description": "A super simple and lightweight event emitter.",
   "license": "MIT",
