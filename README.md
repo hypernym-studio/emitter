@@ -17,7 +17,7 @@
 <pre align="center">pnpm add @hypernym/emitter</pre>
 
 <p align="center">
-  <sub>Size: <code>~0.63 KB</code> min, <code>~0.36 KB</code> gzip</sub>
+  <sub>Size: <code>~0.59 KB</code> min, <code>~0.33 KB</code> gzip</sub>
 </p>
 
 <br>
