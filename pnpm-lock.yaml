@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@hypernym/bundler':
-        specifier: ^0.40.0
-        version: 0.40.0(@types/node@26.6.11)(typescript@7.0.2)
+        specifier: ^0.40.1
+        version: 0.40.1(@types/node@26.6.11)(typescript@7.0.2)
       '@hypernym/changelog':
         specifier: ^0.10.1
         version: 0.10.1(@types/node@26.6.11)(typescript@7.0.2)
@@ -41,11 +41,22 @@ importers:
 
 packages:
 
+  '@hypernym/args@0.10.0':
+    resolution: {integrity: sha512-cc+sWMLpyE1L2592UtAvRSBMbYZALrmC3Cid6rF64WUietPFYDASCkIY7pir8/zScuLQRBp32mHiJfhUjDCJjQ==}
+    peerDependencies:
+      '@types/node': '>=24.0.0'
+      typescript: '>=6.0.0'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      typescript:
+        optional: true
+
   '@hypernym/args@0.3.7':
     resolution: {integrity: sha512-PyX6+VqJ3YJ/jK9MOZahzuUpCUaxym0QdcHn+yNAJinmeoNKclh6AMveuOk/HuiEHOtDP59SY2voEBDiyUhFQA==}
 
-  '@hypernym/bundler@0.40.0':
-    resolution: {integrity: sha512-Dv49F35EXFgLJA8l2UY1/HGkk1yGSzpWC4N9JNaSMBwZQbshkBX19/zn3E8z6ObSU3wSKQpJmDukvRj37SKtHQ==}
+  '@hypernym/bundler@0.40.1':
+    resolution: {integrity: sha512-WaAjGXIAL+ucDdDcmKuyQHVXHDue3WhwxHMEtIsEh2HAJookG2x+ZuO1lQNfU5T/qaZGtl6Us2FZ2guLJpC7wg==}
     hasBin: true
     peerDependencies:
       '@types/node': '>=24.0.0'
@@ -73,6 +84,17 @@ packages:
     peerDependencies:
       '@types/node': '>=20.0.0'
       typescript: '>=5.0.0'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      typescript:
+        optional: true
+
+  '@hypernym/colors@2.0.0':
+    resolution: {integrity: sha512-hEZQmhkYkrWEXVKlYLxG06b/+PwDjXflFTR+fYHv5nnwq/hdzOBsVDVeZOBQYZLJoAdPqEJwTAZ0/OO9fhqzmg==}
+    peerDependencies:
+      '@types/node': '>=24.0.0'
+      typescript: '>=6.0.0'
     peerDependenciesMeta:
       '@types/node':
         optional: true
@@ -111,6 +133,17 @@ packages:
     peerDependencies:
       '@types/node': '>=20.0.0'
       typescript: '>=5.0.0'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      typescript:
+        optional: true
+
+  '@hypernym/utils@4.0.0':
+    resolution: {integrity: sha512-vlpMohKGLLcVzeyTgpmoCJR/R/5eRAHcIIR2EDFxxmR/swtOUPOLOQkzrfGWoYVGuo9cieVA3p6VXhn9s/tpsQ==}
+    peerDependencies:
+      '@types/node': '>=24.0.0'
+      typescript: '>=6.0.0'
     peerDependenciesMeta:
       '@types/node':
         optional: true
@@ -994,13 +1027,18 @@ packages:
 
 snapshots:
 
+  '@hypernym/args@0.10.0(@types/node@26.6.11)(typescript@7.0.2)':
+    optionalDependencies:
+      '@types/node': 26.6.11
+      typescript: 7.0.2
+
   '@hypernym/args@0.3.7': {}
 
-  '@hypernym/bundler@0.40.0(@types/node@26.6.11)(typescript@7.0.2)':
+  '@hypernym/bundler@0.40.1(@types/node@26.6.11)(typescript@7.0.2)':
     dependencies:
-      '@hypernym/args': 0.3.7
-      '@hypernym/colors': 1.0.8(@types/node@26.6.11)(typescript@7.0.2)
-      '@hypernym/utils': 3.4.9(@types/node@26.6.11)(typescript@7.0.2)
+      '@hypernym/args': 0.10.0(@types/node@26.6.11)(typescript@7.0.2)
+      '@hypernym/colors': 2.0.0(@types/node@26.6.11)(typescript@7.0.2)
+      '@hypernym/utils': 4.0.0(@types/node@26.6.11)(typescript@7.0.2)
       rolldown: 1.4.0
       rolldown-plugin-dts: 0.30.4(rolldown@1.4.0)(typescript@7.0.2)
     optionalDependencies:
@@ -1028,6 +1066,11 @@ snapshots:
       '@types/node': 26.6.11
       typescript: 7.0.2
 
+  '@hypernym/colors@2.0.0(@types/node@26.6.11)(typescript@7.0.2)':
+    optionalDependencies:
+      '@types/node': 26.6.11
+      typescript: 7.0.2
+
   '@hypernym/oxfmt-config@0.10.0(oxfmt@0.81.0)(typescript@7.0.2)':
     dependencies:
       oxfmt: 0.81.0
@@ -1047,6 +1090,11 @@ snapshots:
       '@types/node': 26.6.11
 
   '@hypernym/utils@3.4.9(@types/node@26.6.11)(typescript@7.0.2)':
+    optionalDependencies:
+      '@types/node': 26.6.11
+      typescript: 7.0.2
+
+  '@hypernym/utils@4.0.0(@types/node@26.6.11)(typescript@7.0.2)':
     optionalDependencies:
       '@types/node': 26.6.11
       typescript: 7.0.2
